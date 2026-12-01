@@ -1,0 +1,4 @@
+method,cases,precision,recall,f1,top1_accuracy,topk_accuracy,mrr,average_latency_ms,tp,fp,fn,tn
+Exact match,150,1.0,0.72,0.837,0.72,0.72,0.72,5.965,90,0,35,25
+Name-only fuzzy,150,0.944,0.944,0.944,0.944,0.976,0.959,10.425,118,7,7,25
+Multi-field,150,0.968,0.968,0.968,0.968,0.992,0.98,80.406,121,4,4,25

@@ -1,0 +1,37 @@
+{
+  "stress_test_results": [
+    {
+      "reference_rows": 1500,
+      "queries_tested": 30,
+      "candidate_limit": 2500,
+      "avg_candidate_pool": 553.5,
+      "avg_retrieval_ms": 4.579,
+      "p95_retrieval_ms": 6.27,
+      "avg_scoring_ms": 85.313,
+      "p95_scoring_ms": 163.59,
+      "avg_total_ms": 89.892
+    },
+    {
+      "reference_rows": 6000,
+      "queries_tested": 30,
+      "candidate_limit": 2500,
+      "avg_candidate_pool": 1998.4,
+      "avg_retrieval_ms": 15.847,
+      "p95_retrieval_ms": 21.913,
+      "avg_scoring_ms": 279.598,
+      "p95_scoring_ms": 461.37,
+      "avg_total_ms": 295.445
+    },
+    {
+      "reference_rows": 12000,
+      "queries_tested": 30,
+      "candidate_limit": 2500,
+      "avg_candidate_pool": 2275.9,
+      "avg_retrieval_ms": 26.218,
+      "p95_retrieval_ms": 33.12,
+      "avg_scoring_ms": 293.097,
+      "p95_scoring_ms": 460.946,
+      "avg_total_ms": 319.315
+    }
+  ]
+}

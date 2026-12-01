@@ -1,0 +1,4 @@
+reference_rows,queries_tested,candidate_limit,avg_candidate_pool,avg_retrieval_ms,p95_retrieval_ms,avg_scoring_ms,p95_scoring_ms,avg_total_ms
+1500,30,2500,553.5,4.579,6.27,85.313,163.59,89.892
+6000,30,2500,1998.4,15.847,21.913,279.598,461.37,295.445
+12000,30,2500,2275.9,26.218,33.12,293.097,460.946,319.315
