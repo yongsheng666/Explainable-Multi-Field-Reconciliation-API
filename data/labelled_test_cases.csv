@@ -1,0 +1,151 @@
+case_id,input_name,input_address,input_category,expected_match_id,case_type,notes
+Q001,Barcook Bakery - Hougang Neighbourhood 8,108 Hougang Avenue 8 #01-08 Hougang Neighbourhood 8 Singapore 530683,Bakery | Bakery,HPB1310,near_exact,Near-exact case derived from active reference database.
+Q002,Ya Kun Kaya Toast,5 Changi Business Park Central 1 #B1-20 Changi City Point Singapore 486038,Chinese | Café,HPB0229,partial_address,"Name, partial address and category derived from active reference database."
+Q003,Wingstop Bukit Batok Neighbourhood,,,HPB0052,name_only,Name-only derived case from active reference database.
+Q004,Koufu - Commonwealth Neighbourhood 6,106 Commonwealth Drive #01-06 Commonwealth Neighbourhood 6 Singapore 140089,Chinese | Food Court,HPB0564,near_exact,Near-exact case derived from active reference database.
+Q005,McDonald s Hougang Neighbourhood,108 Hougang Avenue 8 #01-08 Hougang Neighbourhood 8 Singapore 530683,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0502,partial_address,"Name, partial address and category derived from active reference database."
+Q006,McDonald s IMM,,,HPB0458,name_only,Name-only derived case from active reference database.
+Q007,Starbucks - Orchard Gateway,277 Orchard Road #B1-15 Orchard Gateway Singapore 238858,Drinks | Café,HPB0286,near_exact,Near-exact case derived from active reference database.
+Q008,Ya Kun Kaya Toast,3 Temasek Boulevard #01-455 Suntec City Singapore 038983,Chinese | Café,HPB0210,partial_address,"Name, partial address and category derived from active reference database."
+Q009,LiHO Tea Bukit Merah,,,HPB1386,name_only,Name-only derived case from active reference database.
+Q010,Boost Juice - ION Orchard,2 Orchard Turn #B4-45 ION Orchard Singapore 238801,Drinks | Kiosk,HPB1117,near_exact,Near-exact case derived from active reference database.
+Q011,Toast Box Marine Parade,110 Marine Parade Central #01-10 Marine Parade Neighbourhood 10 Singapore 440084,Drinks | Café,HPB0179,partial_address,"Name, partial address and category derived from active reference database."
+Q012,Nine Fresh Anchorpoint,,,HPB1210,name_only,Name-only derived case from active reference database.
+Q013,The Soup Spoon - Rivervale Mall,11 Rivervale Crescent #01-15 Rivervale Mall Singapore 545082,Western | Restaurant,HPB0865,near_exact,Near-exact case derived from active reference database.
+Q014,Swensen s Hougang Rivercourt,377 Hougang Street 32 #01-33 Hougang Rivercourt Singapore 530377,Western | Restaurant,HPB0066,partial_address,"Name, partial address and category derived from active reference database."
+Q015,Wingstop Woodlands Neighbourhood 16,,,HPB0062,name_only,Name-only derived case from active reference database.
+Q016,Ya Kun Kaya Toast - City Square Mall,180 Kitchener Road #B1-03 City Square Mall Singapore 208539,Chinese | Café,HPB0192,near_exact,Near-exact case derived from active reference database.
+Q017,McDonald s Chinatown Point,133 New Bridge Road #01-03 Chinatown Point Singapore 059413,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0448,partial_address,"Name, partial address and category derived from active reference database."
+Q018,McDonald s Orchard Gateway,,,HPB0477,name_only,Name-only derived case from active reference database.
+Q019,Saizeriya - Junction 8,9 Bishan Place #B1-16 Junction 8 Singapore 579837,Western | Restaurant,HPB1035,near_exact,Near-exact case derived from active reference database.
+Q020,Nine Fresh Pasir Ris,111 Pasir Ris Drive 6 #01-11 Pasir Ris Neighbourhood 11 Singapore 510444,Dessert | Kiosk,HPB1233,partial_address,"Name, partial address and category derived from active reference database."
+Q021,Wingstop Hougang Neighbourhood 8,,,HPB0055,name_only,Name-only derived case from active reference database.
+Q022,Boost Juice - Hougang Neighbourhood 8,108 Hougang Avenue 8 #01-08 Hougang Neighbourhood 8 Singapore 530683,Drinks | Kiosk,HPB1150,near_exact,Near-exact case derived from active reference database.
+Q023,Subway Parkway Parade,80 Marine Parade Road #B1-84 Parkway Parade Singapore 449269,Western | Quick Service Restaurant/Fast Food | Halal,HPB0408,partial_address,"Name, partial address and category derived from active reference database."
+Q024,Tenderfresh Clementi Neighbourhood 5,,,HPB1467,name_only,Name-only derived case from active reference database.
+Q025,LiHO Tea - NEX,23 Serangoon Central #B2-12 NEX Singapore 556083,Drinks | Kiosk,HPB1331,near_exact,Near-exact case derived from active reference database.
+Q026,Tenderfresh ION Orchard,2 Orchard Turn #B4-45 ION Orchard Singapore 238801,Western | Restaurant | Halal,HPB1437,partial_address,"Name, partial address and category derived from active reference database."
+Q027,The Soup Spoon ION,,,HPB0860,name_only,Name-only derived case from active reference database.
+Q028,McDonald's - NEX,23 Serangoon Central #B2-12 NEX Singapore 556083,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0452,near_exact,Near-exact case derived from active reference database.
+Q029,Stuff d Seletar Mall,33 Sengkang West Avenue #01-20 Seletar Mall Singapore 797653,Western | Quick Service Restaurant/Fast Food | Halal,HPB0920,partial_address,"Name, partial address and category derived from active reference database."
+Q030,Nine Fresh Eastpoint Mall,,,HPB1207,name_only,Name-only derived case from active reference database.
+Q031,Koufu - Sengkang Neighbourhood 12,112 Sengkang Square #01-12 Sengkang Neighbourhood 12 Singapore 545078,Chinese | Food Court,HPB0570,near_exact,Near-exact case derived from active reference database.
+Q032,Wingstop Jewel Changi Airport,78 Airport Boulevard #B2-200 Jewel Changi Airport Singapore 819666,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0014,partial_address,"Name, partial address and category derived from active reference database."
+Q033,Luckin Coffee Tampines Mall,,,HPB0327,name_only,Name-only derived case from active reference database.
+Q034,Tenderfresh - Hillion Mall,17 Petir Road #01-15 Hillion Mall Singapore 678278,Western | Restaurant | Halal,HPB1430,near_exact,Near-exact case derived from active reference database.
+Q035,The Soup Spoon Kallang,1 Stadium Place #01-35 Kallang Wave Mall Singapore 397628,Western | Restaurant,HPB0866,partial_address,"Name, partial address and category derived from active reference database."
+Q036,Kopitiam Pasir Ris Neighbourhood,,,HPB0697,name_only,Name-only derived case from active reference database.
+Q037,Starbucks - Telok Ayer Neighbourhood 19,119 Telok Ayer Street #01-19 Telok Ayer Neighbourhood 19 Singapore 068602,Drinks | Café,HPB0319,near_exact,Near-exact case derived from active reference database.
+Q038,Subway Toa Payoh Neighbourhood,115 Toa Payoh Central #01-15 Toa Payoh Neighbourhood 15 Singapore 310177,Western | Quick Service Restaurant/Fast Food | Halal,HPB0441,partial_address,"Name, partial address and category derived from active reference database."
+Q039,Kopitiam Bukit Merah Neighbourhood,,,HPB0690,name_only,Name-only derived case from active reference database.
+Q040,Ya Kun Kaya Toast - Bedok Mall,311 New Upper Changi Road #B2-60 Bedok Mall Singapore 467360,Chinese | Café,HPB0190,near_exact,Near-exact case derived from active reference database.
+Q041,Mr Bean VivoCity,1 HarbourFront Walk #02-15 VivoCity Singapore 098585,Drinks | Kiosk,HPB0779,partial_address,"Name, partial address and category derived from active reference database."
+Q042,Ya Kun Kaya Toast,,,HPB0199,name_only,Name-only derived case from active reference database.
+Q043,Old Chang Kee - Orchard Gateway,277 Orchard Road #B1-15 Orchard Gateway Singapore 238858,Snacks | Kiosk,HPB0736,near_exact,Near-exact case derived from active reference database.
+Q044,Old Chang Kee Hougang,377 Hougang Street 32 #01-33 Hougang Rivercourt Singapore 530377,Snacks | Kiosk,HPB0705,partial_address,"Name, partial address and category derived from active reference database."
+Q045,Nine Fresh Toa Payoh,,,HPB1237,name_only,Name-only derived case from active reference database.
+Q046,Koufu - Funan,107 North Bridge Road #B2-31 Funan Singapore 179105,Chinese | Food Court,HPB0542,near_exact,Near-exact case derived from active reference database.
+Q047,Swensen s ION Orchard,2 Orchard Turn #B4-45 ION Orchard Singapore 238801,Western | Restaurant,HPB0089,partial_address,"Name, partial address and category derived from active reference database."
+Q048,Crave Waterway Point,,,HPB1495,name_only,Name-only derived case from active reference database.
+Q049,Stuff'd - Kovan Heartland Mall,205 Hougang Street 21 #01-12 Kovan Heartland Mall Singapore 530205,Western | Quick Service Restaurant/Fast Food | Halal,HPB0941,near_exact,Near-exact case derived from active reference database.
+Q050,Boost Juice Westgate,3 Gateway Drive #B1-17 Westgate Singapore 608532,Drinks | Kiosk,HPB1099,partial_address,"Name, partial address and category derived from active reference database."
+Q051,Starbucks Chinatown Point,,,HPB0256,name_only,Name-only derived case from active reference database.
+Q052,Mr Bean - Chinatown Point,133 New Bridge Road #01-03 Chinatown Point Singapore 059413,Drinks | Kiosk,HPB0776,near_exact,Near-exact case derived from active reference database.
+Q053,Toast Box Holland Village,200 Holland Avenue #01-16 Holland Village Singapore 278995,Drinks | Café,HPB0162,partial_address,"Name, partial address and category derived from active reference database."
+Q054,Boost Juice Holland Village,,,HPB1131,name_only,Name-only derived case from active reference database.
+Q055,Food Republic - Century Square,2 Tampines Central 5 #01-19 Century Square Singapore 529509,Chinese | Food Court,HPB0601,near_exact,Near-exact case derived from active reference database.
+Q056,Barcook Bakery Changi City,5 Changi Business Park Central 1 #B1-20 Changi City Point Singapore 486038,Bakery | Bakery,HPB1288,partial_address,"Name, partial address and category derived from active reference database."
+Q057,Barcook Bakery Marina Bay,,,HPB1267,name_only,Name-only derived case from active reference database.
+Q058,Old Chang Kee - Eastpoint Mall,3 Simei Street 6 #B1-12 Eastpoint Mall Singapore 528833,Snacks | Kiosk,HPB0741,near_exact,Near-exact case derived from active reference database.
+Q059,Nine Fresh Toa Payoh,500 Lorong 6 Toa Payoh #01-25 Toa Payoh HDB Hub Singapore 310500,Dessert | Kiosk,HPB1183,partial_address,"Name, partial address and category derived from active reference database."
+Q060,Subway Junction 8,,,HPB0394,name_only,Name-only derived case from active reference database.
+Q061,Tenderfresh - Bukit Panjang Plaza,1 Jelebu Road #01-10 Bukit Panjang Plaza Singapore 677743,Western | Restaurant | Halal,HPB1443,near_exact,Near-exact case derived from active reference database.
+Q062,Toast Box AMK Hub,53 Ang Mo Kio Avenue 3 #B2-40 AMK Hub Singapore 569933,Drinks | Café,HPB0143,partial_address,"Name, partial address and category derived from active reference database."
+Q063,Swensen s Bukit Panjang,,,HPB0094,name_only,Name-only derived case from active reference database.
+Q064,LiHO Tea - Parkway Parade,80 Marine Parade Road #B1-84 Parkway Parade Singapore 449269,Drinks | Kiosk,HPB1355,near_exact,Near-exact case derived from active reference database.
+Q065,McDonald s The Star,1 Vista Exchange Green #B1-34 The Star Vista Singapore 138617,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0467,partial_address,"Name, partial address and category derived from active reference database."
+Q066,Food Republic Tiong Bahru,,,HPB0593,name_only,Name-only derived case from active reference database.
+Q067,Toast Box - Our Tampines Hub,1 Tampines Walk #01-90 Our Tampines Hub Singapore 528523,Drinks | Café,HPB0164,near_exact,Near-exact case derived from active reference database.
+Q068,Ya Kun Kaya Toast,53 Ang Mo Kio Avenue 3 #B2-40 AMK Hub Singapore 569933,Chinese | Café,HPB0207,partial_address,"Name, partial address and category derived from active reference database."
+Q069,Stuff d Funan,,,HPB0929,name_only,Name-only derived case from active reference database.
+Q070,Barcook Bakery - Sembawang Shopping Centre,604 Sembawang Road #01-25 Sembawang Shopping Centre Singapore 758459,Bakery | Bakery,HPB1302,near_exact,Near-exact case derived from active reference database.
+Q071,Old Chang Kee Hougang,90 Hougang Avenue 10 #B1-06 Hougang Mall Singapore 538766,Snacks | Kiosk,HPB0748,partial_address,"Name, partial address and category derived from active reference database."
+Q072,Luckin Coffee Junction 8,,,HPB0334,name_only,Name-only derived case from active reference database.
+Q073,Old Chang Kee - Geylang Neighbourhood 7,107 Geylang Road #01-07 Geylang Neighbourhood 7 Singapore 389211,Snacks | Kiosk,HPB0759,near_exact,Near-exact case derived from active reference database.
+Q074,Old Chang Kee Seletar,33 Sengkang West Avenue #01-20 Seletar Mall Singapore 797653,Snacks | Kiosk,HPB0728,partial_address,"Name, partial address and category derived from active reference database."
+Q075,Subway Ang Mo Kio,,,HPB0430,name_only,Name-only derived case from active reference database.
+Q076,LiHO Tea - Northshore Plaza,407 Northshore Drive #01-18 Northshore Plaza Singapore 820407,Drinks | Kiosk,HPB1373,near_exact,Near-exact case derived from active reference database.
+Q077,Koufu Rivervale Mall,11 Rivervale Crescent #01-15 Rivervale Mall Singapore 545082,Chinese | Food Court,HPB0547,partial_address,"Name, partial address and category derived from active reference database."
+Q078,Tenderfresh 313 Somerset,,,HPB1438,name_only,Name-only derived case from active reference database.
+Q079,LiHO Tea - Bugis Neighbourhood 18,118 Queen Street #01-18 Bugis Neighbourhood 18 Singapore 188534,Drinks | Kiosk,HPB1400,near_exact,Near-exact case derived from active reference database.
+Q080,LiHO Tea Clementi Mall,3155 Commonwealth Avenue West #04-31 Clementi Mall Singapore 129588,Drinks | Kiosk,HPB1328,partial_address,"Name, partial address and category derived from active reference database."
+Q081,Toast Box Seletar Mall,,,HPB0147,name_only,Name-only derived case from active reference database.
+Q082,Barcook Bakery - Clementi Mall,3155 Commonwealth Avenue West #04-31 Clementi Mall Singapore 129588,Bakery | Bakery,HPB1248,near_exact,Near-exact case derived from active reference database.
+Q083,Barcook Bakery Canberra Plaza,133 Canberra View #01-10 Canberra Plaza Singapore 750133,Bakery | Bakery,HPB1301,partial_address,"Name, partial address and category derived from active reference database."
+Q084,Luckin Coffee Velocity Novena,,,HPB0351,name_only,Name-only derived case from active reference database.
+Q085,Boost Juice - VivoCity,1 HarbourFront Walk #02-15 VivoCity Singapore 098585,Drinks | Kiosk,HPB1094,near_exact,Near-exact case derived from active reference database.
+Q086,Crave Northpoint City,930 Yishun Avenue 2 #B2-10 Northpoint City Singapore 769098,Malay | Kiosk | Halal,HPB1494,partial_address,"Name, partial address and category derived from active reference database."
+Q087,Luckin Coffee Westgate,,,HPB0335,name_only,Name-only derived case from active reference database.
+Q088,Stuff'd - Bukit Batok Neighbourhood 3,103 Bukit Batok Street 11 #01-03 Bukit Batok Neighbourhood 3 Singapore 650152,Western | Quick Service Restaurant/Fast Food | Halal,HPB0947,near_exact,Near-exact case derived from active reference database.
+Q089,Mr Bean Plaza Singapura,68 Orchard Road #B2-20 Plaza Singapura Singapore 238839,Drinks | Kiosk,HPB0778,partial_address,"Name, partial address and category derived from active reference database."
+Q090,Koufu Northshore Plaza,,,HPB0553,name_only,Name-only derived case from active reference database.
+Q091,Barcook Bakery - Jurong West Neighbourhood 9,109 Jurong West Street 41 #01-09 Jurong West Neighbourhood 9 Singapore 640498,Bakery | Bakery,HPB1311,near_exact,Near-exact case derived from active reference database.
+Q092,Tenderfresh Tampines Mall,4 Tampines Central 5 #B1-10 Tampines Mall Singapore 529510,Western | Restaurant | Halal,HPB1410,partial_address,"Name, partial address and category derived from active reference database."
+Q093,Boost Juice Canberra Plaza,,,HPB1141,name_only,Name-only derived case from active reference database.
+Q094,McDonald's - Jurong Point,1 Jurong West Central 2 #03-20 Jurong Point Singapore 648886,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0450,near_exact,Near-exact case derived from active reference database.
+Q095,Tenderfresh Hougang Rivercourt,377 Hougang Street 32 #01-33 Hougang Rivercourt Singapore 530377,Western | Restaurant | Halal,HPB1403,partial_address,"Name, partial address and category derived from active reference database."
+Q096,Kopitiam Century Square,,,HPB0665,name_only,Name-only derived case from active reference database.
+Q097,Swensen's - Geylang Neighbourhood 7,107 Geylang Road #01-07 Geylang Neighbourhood 7 Singapore 389211,Western | Restaurant,HPB0115,near_exact,Near-exact case derived from active reference database.
+Q098,McDonald s Compass One,1 Sengkang Square #B1-10 Compass One Singapore 545078,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0470,partial_address,"Name, partial address and category derived from active reference database."
+Q099,Kopitiam Plaza Singapura,,,HPB0647,name_only,Name-only derived case from active reference database.
+Q100,Mr Bean - Geylang Neighbourhood 7,107 Geylang Road #01-07 Geylang Neighbourhood 7 Singapore 389211,Drinks | Kiosk,HPB0822,near_exact,Near-exact case derived from active reference database.
+Q101,Koufu Eastpoint Mall,3 Simei Street 6 #B1-12 Eastpoint Mall Singapore 528833,Chinese | Food Court,HPB0549,partial_address,"Name, partial address and category derived from active reference database."
+Q102,Toast Box Northpoint City,,,HPB0136,name_only,Name-only derived case from active reference database.
+Q103,Subway - Bukit Merah Neighbourhood 4,104 Bukit Merah Central #01-04 Bukit Merah Neighbourhood 4 Singapore 150164,Western | Quick Service Restaurant/Fast Food | Halal,HPB0433,near_exact,Near-exact case derived from active reference database.
+Q104,Boost Juice Boon Lay,120 Boon Lay Place #01-20 Boon Lay Neighbourhood 20 Singapore 640221,Drinks | Kiosk,HPB1162,partial_address,"Name, partial address and category derived from active reference database."
+Q105,Tenderfresh Jurong West Neighbourhood,,,HPB1471,name_only,Name-only derived case from active reference database.
+Q106,Kopitiam - Jurong Point,1 Jurong West Central 2 #03-20 Jurong Point Singapore 648886,Chinese | Food Court,HPB0645,near_exact,Near-exact case derived from active reference database.
+Q107,Subway Hougang Neighbourhood 8,108 Hougang Avenue 8 #01-08 Hougang Neighbourhood 8 Singapore 530683,Western | Quick Service Restaurant/Fast Food | Halal,HPB0436,partial_address,"Name, partial address and category derived from active reference database."
+Q108,LiHO Tea Toa Payoh,,,HPB1343,name_only,Name-only derived case from active reference database.
+Q109,Saizeriya - Bugis Junction,200 Victoria Street #B1-05 Bugis Junction Singapore 188021,Western | Restaurant,HPB1023,near_exact,Near-exact case derived from active reference database.
+Q110,Mr Bean Kovan Heartland,205 Hougang Street 21 #01-12 Kovan Heartland Mall Singapore 530205,Drinks | Kiosk,HPB0811,partial_address,"Name, partial address and category derived from active reference database."
+Q111,Barcook Bakery Toa Payoh,,,HPB1317,name_only,Name-only derived case from active reference database.
+Q112,Stuff'd - Our Tampines Hub,1 Tampines Walk #01-90 Our Tampines Hub Singapore 528523,Western | Quick Service Restaurant/Fast Food | Halal,HPB0940,near_exact,Near-exact case derived from active reference database.
+Q113,Starbucks Alexandra Retail Centre,460 Alexandra Road #02-10 Alexandra Retail Centre Singapore 119963,Drinks | Café,HPB0293,partial_address,"Name, partial address and category derived from active reference database."
+Q114,Koufu Velocity Novena Square,,,HPB0543,name_only,Name-only derived case from active reference database.
+Q115,McDonald's - Sengkang Neighbourhood 12,112 Sengkang Square #01-12 Sengkang Neighbourhood 12 Singapore 545078,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0506,near_exact,Near-exact case derived from active reference database.
+Q116,Boost Juice Paya Lebar,10 Paya Lebar Road #B2-10 Paya Lebar Quarter Singapore 409057,Drinks | Kiosk,HPB1104,partial_address,"Name, partial address and category derived from active reference database."
+Q117,Koufu ION Orchard,,,HPB0539,name_only,Name-only derived case from active reference database.
+Q118,Nine Fresh - 313@Somerset,313 Orchard Road #B3-36 313@Somerset Singapore 238895,Dessert | Kiosk,HPB1198,near_exact,Near-exact case derived from active reference database.
+Q119,The Soup Spoon Sembawang,604 Sembawang Road #01-25 Sembawang Shopping Centre Singapore 758459,Western | Restaurant,HPB0878,partial_address,"Name, partial address and category derived from active reference database."
+Q120,Nine Fresh Great World,,,HPB1196,name_only,Name-only derived case from active reference database.
+Q121,Mr Bean - Bukit Batok Neighbourhood 3,103 Bukit Batok Street 11 #01-03 Bukit Batok Neighbourhood 3 Singapore 650152,Drinks | Kiosk,HPB0818,near_exact,Near-exact case derived from active reference database.
+Q122,Old Chang Kee Changi,5 Changi Business Park Central 1 #B1-20 Changi City Point Singapore 486038,Snacks | Kiosk,HPB0742,partial_address,"Name, partial address and category derived from active reference database."
+Q123,Starbucks ION Orchard,,,HPB0284,name_only,Name-only derived case from active reference database.
+Q124,Saizeriya - Suntec City,3 Temasek Boulevard #01-455 Suntec City Singapore 038983,Western | Restaurant,HPB1044,near_exact,Near-exact case derived from active reference database.
+Q125,Encik Tan Jurong West,109 Jurong West Street 41 #01-09 Jurong West Neighbourhood 9 Singapore 640498,Chinese | Restaurant | Halal,HPB1011,partial_address,"Name, partial address and category derived from active reference database."
+N001,Nonexistent Test Venue 1,999 Unknown Road 1,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N002,Nonexistent Test Venue 2,999 Unknown Road 2,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N003,Nonexistent Test Venue 3,999 Unknown Road 3,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N004,Nonexistent Test Venue 4,999 Unknown Road 4,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N005,Nonexistent Test Venue 5,999 Unknown Road 5,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N006,Nonexistent Test Venue 6,999 Unknown Road 6,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N007,Nonexistent Test Venue 7,999 Unknown Road 7,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N008,Nonexistent Test Venue 8,999 Unknown Road 8,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N009,Nonexistent Test Venue 9,999 Unknown Road 9,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N010,Nonexistent Test Venue 10,999 Unknown Road 10,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N011,Nonexistent Test Venue 11,999 Unknown Road 11,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N012,Nonexistent Test Venue 12,999 Unknown Road 12,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N013,Nonexistent Test Venue 13,999 Unknown Road 13,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N014,Nonexistent Test Venue 14,999 Unknown Road 14,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N015,Nonexistent Test Venue 15,999 Unknown Road 15,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N016,Nonexistent Test Venue 16,999 Unknown Road 16,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N017,Nonexistent Test Venue 17,999 Unknown Road 17,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N018,Nonexistent Test Venue 18,999 Unknown Road 18,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N019,Nonexistent Test Venue 19,999 Unknown Road 19,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N020,Nonexistent Test Venue 20,999 Unknown Road 20,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N021,Nonexistent Test Venue 21,999 Unknown Road 21,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N022,Nonexistent Test Venue 22,999 Unknown Road 22,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N023,Nonexistent Test Venue 23,999 Unknown Road 23,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N024,Nonexistent Test Venue 24,999 Unknown Road 24,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.
+N025,Nonexistent Test Venue 25,999 Unknown Road 25,Imaginary Cuisine,NO_MATCH,negative_no_match,Synthetic negative case used to evaluate threshold handling.

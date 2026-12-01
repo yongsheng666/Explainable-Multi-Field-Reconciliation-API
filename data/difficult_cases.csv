@@ -1,0 +1,13 @@
+case_id,input_name,input_address,input_category,expected_match_id,difficulty,inspection_focus
+Q001,Barcook Bakery - Hougang Neighbourhood 8,108 Hougang Avenue 8 #01-08 Hougang Neighbourhood 8 Singapore 530683,Bakery | Bakery,HPB1310,near_exact,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+Q002,Ya Kun Kaya Toast,5 Changi Business Park Central 1 #B1-20 Changi City Point Singapore 486038,Chinese | Café,HPB0229,partial_address,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+Q003,Wingstop Bukit Batok Neighbourhood,,,HPB0052,name_only,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+Q004,Koufu - Commonwealth Neighbourhood 6,106 Commonwealth Drive #01-06 Commonwealth Neighbourhood 6 Singapore 140089,Chinese | Food Court,HPB0564,near_exact,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+Q005,McDonald s Hougang Neighbourhood,108 Hougang Avenue 8 #01-08 Hougang Neighbourhood 8 Singapore 530683,Fast Food | Quick Service Restaurant/Fast Food | Halal,HPB0502,partial_address,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+Q006,McDonald s IMM,,,HPB0458,name_only,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+Q007,Starbucks - Orchard Gateway,277 Orchard Road #B1-15 Orchard Gateway Singapore 238858,Drinks | Café,HPB0286,near_exact,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+Q008,Ya Kun Kaya Toast,3 Temasek Boulevard #01-455 Suntec City Singapore 038983,Chinese | Café,HPB0210,partial_address,Inspect whether the explanation and threshold decision are appropriate for this noisy query.
+N022,Nonexistent Test Venue 22,999 Unknown Road 22,Imaginary Cuisine,NO_MATCH,negative_no_match,Check that the system avoids overconfident matches for a no-match query.
+N023,Nonexistent Test Venue 23,999 Unknown Road 23,Imaginary Cuisine,NO_MATCH,negative_no_match,Check that the system avoids overconfident matches for a no-match query.
+N024,Nonexistent Test Venue 24,999 Unknown Road 24,Imaginary Cuisine,NO_MATCH,negative_no_match,Check that the system avoids overconfident matches for a no-match query.
+N025,Nonexistent Test Venue 25,999 Unknown Road 25,Imaginary Cuisine,NO_MATCH,negative_no_match,Check that the system avoids overconfident matches for a no-match query.

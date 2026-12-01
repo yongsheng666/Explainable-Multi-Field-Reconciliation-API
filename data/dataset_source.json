@@ -1,0 +1,13 @@
+{
+  "selected_source": "Healthier Dining Partners - F&B Partners",
+  "publisher": "Health Promotion Board (HPB), Singapore",
+  "platform": "data.gov.sg",
+  "dataset_id": "d_c475b9170c08f90580f4041bffd51639",
+  "official_url": "https://data.gov.sg/datasets/d_c475b9170c08f90580f4041bffd51639/view",
+  "official_format": "CSV",
+  "official_reported_size": "535.9 KB",
+  "official_reported_rows": "approximately 2.5K rows",
+  "packaged_file": "data/sg_healthier_dining_partners_sample.csv",
+  "packaged_rows": 1500,
+  "notes": "The ZIP includes a 1,500-record packaged working dataset for offline reproducibility and an optional remote importer for live data.gov.sg records."
+}
