@@ -1,4 +1,4 @@
-# EntityBridge — Explainable Multi-Field Reconciliation API
+# Explainable Multi-Field Reconciliation API
 
 A data reconciliation service that identifies likely matches between inconsistent records and a reference database. Built as a computer science final-year project (CM3070, template CM3010 — Reconciliation Service for a Dataset), EntityBridge demonstrates entity resolution, backend API development, transparent scoring and empirical evaluation using a Singapore food and beverage (F&B) use case.
 
