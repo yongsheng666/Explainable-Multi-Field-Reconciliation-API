@@ -1,0 +1,89 @@
+/* Global colour variables used across the whole UI. */
+:root {
+  --ink: #1e293b;
+  --muted: #64748b;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --line: #dbe3ef;
+  --primary: #2456d6;
+  --primary-dark: #17398e;
+  --good: #0f766e;
+  --med: #b45309;
+  --low: #b91c1c;
+}
+/* Reset/layout basics. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--ink); }
+a { color: var(--primary); text-decoration: none; }
+/* Header and navigation bar. */
+.site-header { background: #0f172a; color: white; display: flex; justify-content: space-between; gap: 1rem; align-items: center; padding: 1.2rem 2rem; }
+.site-header h1 { margin: 0; font-size: 1.5rem; }
+.site-header p { margin: .25rem 0 0; color: #cbd5e1; }
+.site-header nav { display: flex; gap: 1rem; flex-wrap: wrap; }
+.site-header nav a { color: white; border: 1px solid #475569; padding: .45rem .7rem; border-radius: .5rem; }
+/* Main page container and card layout. */
+.container { max-width: 1180px; margin: 0 auto; padding: 2rem; }
+.hero { margin-bottom: 1rem; }
+.hero h2 { margin-bottom: .25rem; }
+.card, .result-card { background: var(--card); border: 1px solid var(--line); border-radius: 1rem; padding: 1.2rem; box-shadow: 0 8px 18px rgba(15,23,42,.06); }
+/* Reconciliation form layout. */
+.form-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; align-items: end; }
+label { display: flex; flex-direction: column; gap: .35rem; font-weight: 700; }
+input { border: 1px solid #cbd5e1; border-radius: .6rem; padding: .75rem; font-size: 1rem; background: white; }
+button { border: 0; border-radius: .6rem; padding: .82rem 1.1rem; background: var(--primary); color: white; font-weight: 700; cursor: pointer; }
+button:hover { background: var(--primary-dark); }
+.required { color: var(--low); }
+/* Ranked result cards and baseline comparison panel. */
+.results-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 1.2rem; margin-top: 2rem; }
+.result-card { margin-bottom: 1rem; }
+.result-header { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; }
+.result-header h3 { margin: .15rem 0 .35rem; }
+.result-header p { margin: 0; color: var(--muted); }
+.rank { display: inline-block; background: #e0e7ff; color: #3730a3; border-radius: 999px; padding: .2rem .55rem; font-weight: 700; font-size: .85rem; }
+/* Score badges use colour to show high/medium/low confidence. */
+.score { min-width: 92px; text-align: center; border-radius: .8rem; padding: .65rem; color: white; }
+.score span { display: block; font-size: 1.45rem; font-weight: 800; }
+.score small { display: block; margin-top: .1rem; }
+.score.high { background: var(--good); }
+.score.medium { background: var(--med); }
+.score.low { background: var(--low); }
+/* Field-level explanation score grid inside each result card. */
+.score-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: 1rem 0; }
+.score-grid div { background: #f1f5f9; border-radius: .7rem; padding: .7rem; }
+dt { color: var(--muted); font-size: .85rem; }
+dd { margin: .15rem 0 0; font-weight: 800; }
+.reason { background: #fefce8; border: 1px solid #fde68a; border-radius: .7rem; padding: .8rem; }
+pre { white-space: pre-wrap; background: #0f172a; color: #e2e8f0; padding: 1rem; border-radius: .6rem; overflow-x: auto; }
+.baseline h3 { margin-bottom: .3rem; }
+.muted { color: var(--muted); }
+.search-form { display: flex; gap: .75rem; align-items: center; }
+.search-form input { flex: 1; }
+/* Scrollable tables for database and evaluation pages. */
+.table-wrap { overflow-x: auto; background: white; border: 1px solid var(--line); border-radius: 1rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { padding: .75rem; border-bottom: 1px solid var(--line); text-align: left; }
+th { background: #eff6ff; }
+/* Responsive layout for narrower screens. */
+@media (max-width: 900px) {
+  .form-grid, /* Ranked result cards and baseline comparison panel. */
+.results-layout { grid-template-columns: 1fr; }
+  /* Header and navigation bar. */
+.site-header { flex-direction: column; align-items: flex-start; }
+  /* Field-level explanation score grid inside each result card. */
+.score-grid { grid-template-columns: repeat(2, 1fr); }
+}
+/* Threshold and decision labels used on reconcile/evaluation pages. */
+.threshold-note { margin-top: 1rem; }
+.threshold-note h3 { margin: 0 0 .35rem; }
+.decision { display: inline-block; margin-top: .5rem; padding: .25rem .6rem; border-radius: 999px; font-weight: 800; font-size: .85rem; }
+.decision.strong-match { background: #ccfbf1; color: #0f766e; }
+.decision.possible-match { background: #fef3c7; color: #92400e; }
+.decision.no-strong-match { background: #fee2e2; color: #991b1b; }
+.card + .card { margin-top: 1.2rem; }
+ul { line-height: 1.6; }
+.table-wrap table td, .table-wrap table th { vertical-align: top; }
+
+/* Link styled like a button for CSV export/demo actions. */
+.button-link { display: inline-block; background: var(--primary); color: white; padding: .75rem 1rem; border-radius: .6rem; font-weight: 700; margin-top: .5rem; }
+.button-link:hover { background: var(--primary-dark); color: white; }
+code { background: #eef2ff; padding: .1rem .3rem; border-radius: .25rem; }
