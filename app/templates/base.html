@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Base template shared by every page. Child templates insert their content into the block below. -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reconciliation Project</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <!-- Top navigation appears on every page so the prototype feels like one application. -->
+  <header class="site-header">
+    <div>
+      <h1>Reconciliation Project</h1>
+      <p>Explainable multi-field reconciliation with a SQLite reference database</p>
+    </div>
+    <nav>
+      <a href="/">Reconcile</a>
+      <a href="/items">Browse Database</a>
+      <a href="/evaluation">Evaluation</a>
+      <a href="/client-demo">Client Demo</a>
+      <a href="/dataset">Dataset</a>
+      <a href="/openrefine-help">OpenRefine</a>
+      <a href="/docs">API Docs</a>
+    </nav>
+  </header>
+  <!-- Main content area. Each page supplies its own body through the Jinja block. -->
+  <main class="container">
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

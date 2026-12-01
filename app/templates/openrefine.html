@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h2>OpenRefine-compatible endpoint</h2>
+  <p>The application includes a minimal OpenRefine-style reconciliation endpoint so the service can be called by a reconciliation client rather than only by the built-in browser form.</p>
+</section>
+
+<section class="card">
+  <h2>Endpoint</h2>
+  <pre>http://127.0.0.1:8000/openrefine</pre>
+  <p>When opened with GET, the endpoint returns service metadata. When called with POST and a <code>queries</code> JSON field, it returns OpenRefine-style reconciliation results.</p>
+</section>
+
+<section class="card">
+  <h2>Example batch request</h2>
+  <pre>{
+  "q0": {
+    "query": "Wingstop Hougang Rivercourt",
+    "properties": [
+      {"id": "address", "v": "377 Hougang St 32"},
+      {"id": "category", "v": "Fast Food"}
+    ]
+  }
+}</pre>
+  <p>The response contains a <code>result</code> list with candidate IDs, names, scores, match flags and score features.</p>
+</section>
+
+<section class="card">
+  <h2>Why this matters</h2>
+  <p>The original browser form is useful for demonstration, but the project brief is about a reconciliation service. This endpoint shows the matching engine can be called as a service by an external client, which is closer to OpenRefine-style use.</p>
+  <p><a href="/docs">Test the endpoint in FastAPI API Docs</a></p>
+  <p>The full local OpenRefine workflow is documented in <code>docs/HOW_TO_USE_WITH_OPENREFINE.md</code>. Use this file for step-by-step testing and screenshot evidence.</p>
+</section>
+{% endblock %}

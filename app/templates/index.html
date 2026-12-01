@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- Main reconciliation page: explains the purpose and threshold decisions before the form. -->
+<section class="hero">
+  <div>
+    <h2>Reconcile a messy record</h2>
+    <p>The database currently contains <strong>{{ database_count }}</strong> reference items. Enter a name, address, and category to retrieve ranked candidate matches with field-level explanations.</p>
+  </div>
+  <div class="threshold-note card">
+    <h3>Threshold handling</h3>
+    <p><strong>Strong match</strong>: score ≥ 0.80. <strong>Possible match</strong>: score ≥ 0.55. <strong>No strong match</strong>: score &lt; 0.55. Scores use evidence-adjusted weights, so blank address/category fields are not treated as automatic zero evidence. Low-coverage results should still be reviewed manually.</p>
+  </div>
+</section>
+
+<!-- User input form. Name is required; address/category are optional evidence fields. -->
+<form class="card form-grid" method="post" action="/reconcile">
+  <label>
+    Name <span class="required">*</span>
+    <input name="name" value="{{ query.name }}" placeholder="Wingstop Hougang Rivercourt" required />
+  </label>
+  <label>
+    Address
+    <input name="address" value="{{ query.address }}" placeholder="377 Hougang St 32" />
+  </label>
+  <label>
+    Category
+    <input name="category" value="{{ query.category }}" placeholder="Fast Food" />
+  </label>
+  <label>
+    Top K
+    <input type="number" name="top_k" value="{{ query.top_k }}" min="1" max="20" />
+  </label>
+  <button type="submit">Find matches</button>
+</form>
+
+<!-- Results are only shown after the user submits the form. -->
+{% if results is not none %}
+<section class="results-layout">
+  <div>
+    <h2>Ranked matches</h2>
+    <!-- Loop through ranked multi-field candidates returned by app.matching.reconcile(). -->
+    {% for result in results %}
+    <article class="result-card">
+      <div class="result-header">
+        <div>
+          <span class="rank">#{{ loop.index }}</span>
+          <h3>{{ result.name }}</h3>
+          <p>{{ result.address }} · {{ result.category }}</p>
+          <p><span class="decision {{ result.decision|lower|replace(' ', '-') }}">{{ result.decision }}</span></p>
+        </div>
+        <div class="score {{ result.confidence|lower }}">
+          <span>{{ "%.3f"|format(result.overall_score) }}</span>
+          <small>{{ result.confidence }}</small>
+        </div>
+      </div>
+      <!-- Field-level score breakdown: this is the visible explanation layer. -->
+      <dl class="score-grid">
+        <div><dt>Name</dt><dd>{{ "%.3f"|format(result.explanation.name_similarity) }}</dd></div>
+        <div><dt>Address</dt><dd>{{ "%.3f"|format(result.explanation.address_similarity) }}</dd></div>
+        <div><dt>Category</dt><dd>{{ "%.3f"|format(result.explanation.category_match) }}</dd></div>
+        <div><dt>Evidence</dt><dd>{{ "%.3f"|format(result.explanation.evidence_coverage) }}</dd></div>
+      </dl>
+      <p class="reason">{{ result.explanation.reason }} {{ result.explanation.decision_reason }}</p>
+      <details>
+        <summary>Structured explanation</summary>
+        <pre>{{ result.explanation }}</pre>
+      </details>
+    </article>
+    {% endfor %}
+  </div>
+  <!-- Baseline panel compares exact and name-only fuzzy methods against the main multi-field result. -->
+  <aside class="card baseline">
+    <h2>Baseline comparison</h2>
+    <h3>Exact match</h3>
+    {% if baseline.exact %}
+      <ul>{% for item in baseline.exact %}<li>{{ item.name }} — {{ item.overall_score }}</li>{% endfor %}</ul>
+    {% else %}
+      <p>No exact name match.</p>
+    {% endif %}
+    <h3>Name-only fuzzy top result</h3>
+    {% if baseline.name_only %}
+      <p><strong>{{ baseline.name_only[0].name }}</strong><br />Score: {{ "%.3f"|format(baseline.name_only[0].overall_score) }}<br />Decision: {{ baseline.name_only[0].decision }}</p>
+      <p class="muted">This baseline ignores address and category evidence.</p>
+    {% else %}
+      <p>No name-only results.</p>
+    {% endif %}
+    <p><a href="/evaluation">View labelled evaluation results</a></p>
+  </aside>
+</section>
+{% endif %}
+{% endblock %}

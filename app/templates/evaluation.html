@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- Evaluation dashboard: compares all three methods inside the app. -->
+<section class="hero">
+  <h2>Evaluation dashboard</h2>
+  <p>This page runs the labelled test cases inside the application against exact matching, name-only fuzzy matching and multi-field matching. The app uses the included Singapore HPB F&B outlet database and retrieves likely candidates from SQLite before applying fuzzy scoring.</p>
+</section>
+
+<!-- Labelled summary metrics: precision/recall/F1/ranking metrics for each method. -->
+<section class="card">
+  <h2>Labelled evaluation results</h2>
+  <p class="muted">Reference items: {{ evaluation.reference_item_count }} · Labelled cases: {{ evaluation.case_count }} · Top-k: {{ evaluation.top_k }}</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Method</th><th>Precision</th><th>Recall</th><th>F1</th><th>Top-1</th><th>Top-k</th><th>MRR</th><th>Avg latency (ms)</th><th>TP/FP/FN/TN</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for s in evaluation.summaries %}
+        <tr>
+          <td>{{ s.method }}</td>
+          <td>{{ "%.3f"|format(s.precision) }}</td>
+          <td>{{ "%.3f"|format(s.recall) }}</td>
+          <td>{{ "%.3f"|format(s.f1) }}</td>
+          <td>{{ "%.3f"|format(s.top1_accuracy) }}</td>
+          <td>{{ "%.3f"|format(s.topk_accuracy) }}</td>
+          <td>{{ "%.3f"|format(s.mrr) }}</td>
+          <td>{{ "%.3f"|format(s.average_latency_ms) }}</td>
+          <td>{{ s.tp }}/{{ s.fp }}/{{ s.fn }}/{{ s.tn }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Per-case details allow failures and ranking behaviour to be inspected. -->
+<section class="card">
+  <h2>Multi-field case-level results</h2>
+  {% set multifield = evaluation.summaries|selectattr('method', 'equalto', 'Multi-field')|list|first %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Case</th><th>Expected</th><th>Top candidate</th><th>Score</th><th>Decision</th><th>Rank of expected</th><th>Candidate pool</th><th>Latency ms</th></tr>
+      </thead>
+      <tbody>
+        {% for d in multifield.details %}
+        <tr>
+          <td>{{ d.case_id }}</td>
+          <td>{{ d.expected_match_id }}</td>
+          <td>{{ d.top_candidate_id }} — {{ d.top_candidate_name }}</td>
+          <td>{{ d.top_score }}</td>
+          <td>{{ d.decision }}</td>
+          <td>{{ d.rank_of_expected }}</td>
+          <td>{{ d.candidate_pool_size }}</td>
+          <td>{{ d.latency_ms }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Qualitative interpretability section: shows explanations for difficult examples. -->
+<section class="card">
+  <h2>Difficult cases for explanation inspection</h2>
+  <p class="muted">These cases are used for qualitative inspection of interpretability, missing fields, ambiguous matches and weak/no-match behaviour.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Case</th><th>Difficulty</th><th>Expected</th><th>Top candidate</th><th>Score</th><th>Decision</th><th>Candidate pool</th><th>Reason</th><th>Inspection focus</th></tr>
+      </thead>
+      <tbody>
+        {% for c in difficult_cases %}
+        <tr>
+          <td>{{ c.case_id }}</td>
+          <td>{{ c.difficulty }}</td>
+          <td>{{ c.expected_match_id }}</td>
+          <td>{{ c.top_candidate_id }} — {{ c.top_candidate_name }}</td>
+          <td>{{ c.top_score }}</td>
+          <td>{{ c.decision }}</td>
+          <td>{{ c.candidate_pool_size }}</td>
+          <td>{{ c.reason }}</td>
+          <td>{{ c.inspection_focus }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- Dataset page: records why this Singapore food-related dataset is suitable. -->
+<section class="hero">
+  <h2>Dataset justification</h2>
+  <p>The application uses a Singapore food-related reference database based on HPB's Healthier Dining Partners - F&amp;B Partners dataset.</p>
+</section>
+
+<!-- Current dataset size and evaluation case count are pulled from the running app. -->
+<section class="card">
+  <h2>Current active database</h2>
+  <p>The current SQLite database contains <strong>{{ database_count }}</strong> reference records and <strong>{{ labelled_case_count }}</strong> labelled evaluation cases.</p>
+  <p>The dataset is included inside the ZIP, so the application can run and be evaluated offline without downloading a large external file.</p>
+</section>
+
+<section class="card">
+  <h2>Selected Singapore dataset</h2>
+  <p>The selected source is <strong>Healthier Dining Partners - F&amp;B Partners</strong>, published by Singapore's Health Promotion Board on data.gov.sg. The source page describes the dataset as an F&amp;B partners CSV containing fields such as company name, brand name, F&amp;B setting, dining concept, category, outlet name, outlet address, region and menu endorsement criteria.</p>
+  <p>The official data.gov.sg page reports a CSV of about <strong>2.5K rows</strong> and <strong>535.9 KB</strong>. The packaged app includes a <strong>1,500-record working dataset</strong> mapped into the v schema so the application and evaluation dashboard can run offline.</p>
+  <pre>python scripts/import_hpb_healthier_dining.py --limit 1500
+python scripts/evaluate_matching.py</pre>
+</section>
+
+<!-- Field mapping explains how source columns become matching fields. -->
+<section class="card">
+  <h2>Field mapping</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>HPB-style source field</th><th>reconciliation field</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>Name_of_Outlet</td><td>name</td><td>Main text field for reconciliation.</td></tr>
+        <tr><td>Outlet_Address</td><td>address</td><td>Location evidence for multi-field scoring.</td></tr>
+        <tr><td>Category + FnB_Setting + Dining_Concept</td><td>category</td><td>Context evidence for outlet type and food category.</td></tr>
+        <tr><td>_id</td><td>id / external_id</td><td>Known identifier for labelled evaluation.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Why this dataset is suitable</h2>
+  <ul>
+    <li>It is Singapore-based and food-related, matching the project domain.</li>
+    <li>It has more than 1,000 records, which gives the evaluation more realistic candidate ambiguity.</li>
+    <li>It contains repeated brands across multiple outlet locations, making name-only matching less reliable.</li>
+    <li>It supports multi-field matching because each item has name, address, and category/context fields.</li>
+    <li>It avoids personal data because it describes F&amp;B outlets rather than private individuals.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2>Evaluation inside the app</h2>
+  <p>The <a href="/evaluation">evaluation dashboard</a> calculates labelled evaluation results inside the web app. It compares exact matching, name-only fuzzy matching and multi-field matching using precision, recall, F1 score, top-k accuracy, mean reciprocal rank and latency.</p>
+</section>
+
+
+
+<section class="card">
+  <h2>Data consistency, reliability and cleaning needs</h2>
+  <p>The dataset is reliable enough for this project because it is structured around outlet names, outlet addresses and food/category context. However, reconciliation still requires cleaning because real outlet records contain repeated brands, punctuation differences, abbreviations, building names, unit numbers and category labels that combine several types of context.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Data issue</th><th>Risk for reconciliation</th><th>Cleaning / mitigation used</th></tr></thead>
+      <tbody>
+        <tr><td>Repeated brands across many locations</td><td>Name-only matching may choose the wrong outlet.</td><td>Address and category are included in the multi-field score.</td></tr>
+        <tr><td>Address abbreviations such as St, Ave or FC</td><td>Equivalent addresses may appear different.</td><td>The matching engine expands common Singapore-style abbreviations.</td></tr>
+        <tr><td>Punctuation and spacing differences</td><td>Exact matching fails even when records refer to the same outlet.</td><td>Text is lowercased, punctuation is removed, and whitespace is normalised.</td></tr>
+        <tr><td>Category overlap</td><td>Similar food concepts may not use identical labels.</td><td>Category is supporting evidence and does not dominate the score.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2>Second dataset and combined output</h2>
+  <p>The app includes <code>data/second_query_dataset.csv</code>, a separate messy query dataset used to test reconciliation against the HPB reference database. The <a href="/client-demo">Client Demo</a> page reconciles this second dataset and exports a combined CSV containing the query record, matched reference item, score, decision and explanation.</p>
+</section>
+
+<section class="card">
+  <h2>OpenRefine-style service endpoint</h2>
+  <p>The app includes a minimal <code>/openrefine</code> endpoint that returns service metadata and accepts batched query requests. This does not implement every optional part of the reconciliation standard, but it demonstrates that the matching engine can be called as a reconciliation service by an external client rather than only through the browser form.</p>
+</section>
+
+<section class="card">
+  <h2>Limitations and ethical note</h2>
+  <p>The bundled file is a reproducible coursework dataset shaped around the selected HPB F&amp;B partner schema. For a live official extract, run the optional remote importer on a machine with Internet access. The main ethical risks are incorrect linkage and overconfidence rather than personal privacy, so the app displays threshold decisions and field-level explanations.</p>
+</section>
+{% endblock %}

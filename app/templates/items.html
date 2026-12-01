@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- Database browser page: lets users inspect the records being searched. -->
+<section class="hero">
+  <h2>Reference database</h2>
+  <p>Browse the SQLite-backed reference items used by the reconciliation engine.</p>
+</section>
+<!-- Search form filters by outlet name, address, or category. -->
+<form class="card search-form" method="get" action="/items">
+  <input name="search" value="{{ search }}" placeholder="Search name, address, or category" />
+  <button type="submit">Search</button>
+</form>
+<p class="muted">Showing {{ items|length }} of {{ total }} items.</p>
+<!-- Reference records are displayed in a table for transparency. -->
+<div class="table-wrap">
+<table>
+  <thead>
+    <tr><th>ID</th><th>Name</th><th>Address</th><th>Category</th><th>Source</th></tr>
+  </thead>
+  <tbody>
+    {% for item in items %}
+    <tr>
+      <td>{{ item.id }}</td>
+      <td>{{ item.name }}</td>
+      <td>{{ item.address }}</td>
+      <td>{{ item.category }}</td>
+      <td>{{ item.source }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock %}

@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+<!-- Client demo page: demonstrates the app reconciling a separate query dataset. -->
+<section class="hero">
+  <h2>Second dataset reconciliation client</h2>
+  <p>This page simulates a client that calls the reconciliation API with a separate messy query dataset. It demonstrates the "second dataset" and "combined output" requirements from the project brief.</p>
+</section>
+
+<section class="card">
+  <h2>What this page proves</h2>
+  <ul>
+    <li>The HPB records are used as the reference dataset exposed through the API.</li>
+    <li>The second query dataset contains noisy external-style records to reconcile against the reference data.</li>
+    <li>The output combines query fields, matched reference fields, scores, threshold decisions and explanations.</li>
+    <li>The combined result can be exported as CSV for further analysis or report evidence.</li>
+  </ul>
+  <p><a class="button-link" href="/export/reconciled.csv">Download combined reconciled CSV</a></p>
+</section>
+
+<section class="card">
+  <h2>Reconciled query dataset</h2>
+  <p class="muted">Showing {{ rows|length }} reconciled query rows from <code>data/second_query_dataset.csv</code>.</p>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Query</th><th>Input record</th><th>Expected</th><th>Top match</th><th>Score</th><th>Decision</th><th>Correct?</th><th>Explanation</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in rows %}
+        <tr>
+          <td>{{ r.query_id }}</td>
+          <td><strong>{{ r.query_name }}</strong><br>{{ r.query_address }}<br><span class="muted">{{ r.query_category }}</span></td>
+          <td>{{ r.expected_match_id }}<br><span class="muted">{{ r.expected_name }}</span></td>
+          <td>{{ r.matched_id }}<br><strong>{{ r.matched_name }}</strong><br><span class="muted">{{ r.matched_address }}</span></td>
+          <td>{{ r.overall_score }}</td>
+          <td>{{ r.decision }}</td>
+          <td>{{ "Yes" if r.correct_top1 else "No" }}</td>
+          <td>{{ r.reason }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
